@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository has moved.** It is now `services/jira` in
+> [brindeshwar/meeting-hub-poc](https://github.com/brindeshwar/meeting-hub-poc/tree/main/services/jira),
+> with its full history, together with the hub, the Slack bot and the Jira service.
+> This repository is archived (read-only) and no longer maintained.
+
 # Jira Task Service
 
 [![CI](https://github.com/brindeshwar/poc_jira/actions/workflows/ci.yml/badge.svg)](https://github.com/brindeshwar/poc_jira/actions/workflows/ci.yml)
